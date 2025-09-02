@@ -1,0 +1,7 @@
+.container{
+    height: 300px;width: 300px;background-color: rgb(209, 153, 196);display: flex;align-items: center;justify-content: center;
+    flex-direction: column;border: 2px solid rgb(27, 22, 22);
+}
+button{
+    height: 40px;width: 50px;background-color: rgb(120, 111, 111);
+}

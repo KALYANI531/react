@@ -1,0 +1,474 @@
+*{
+    padding: 0;margin: 0;
+}
+.header{
+    height: 70px;width: 100%;
+}
+.logo{
+    height: 50px;width: 100px;
+    background: url('./eventimg.2.webp');
+    background-color: rgb(201, 222, 222);position: absolute;left: 20px;background-size: 100% 100%;border-radius: 50%;
+}
+.heading{
+    color:  rgb(91, 11, 126) ;
+}
+.head{
+    height: 70px;width: 100%;background-color: lavender;background: linear-gradient(rgb(198, 132, 226),lavender);
+    display: flex;flex-direction: row;align-items: center;justify-content: center;position: relative;
+    
+}
+.btn{
+    height: 40px;width: 100px;background-color: white;position: absolute;right: 335px;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145);
+}
+.login{
+    height: 40px;width: 100px;background-color: white;position: absolute;right: 120px;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145);
+
+}
+.homebutton{
+    height: 60px;width: 100%;background-color: lavender;display: flex;flex-direction: row;
+}
+.data{
+    height: 50px;width: 50%;font-size: 30px;color:  rgb(91, 11, 126) ;padding-left: 20px;
+    /* background-color: antiquewhite; */
+}
+.allbtn{
+    height: 60px;width: 50%;
+    display: flex;align-items: center;justify-content: space-evenly;flex-direction: row;
+    /* background-color: rgb(187, 132, 59); */
+}
+ .hbtn{
+    height: 40px;width: 100px;background-color: white;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145);  
+}
+.homeimage{
+    height: 600px;width: 100%;background-color: lavender;align-items: center;justify-content: center;display: flex;flex-direction: column;
+    gap: 5%;
+}
+.image{
+    height: 85%;width: 60%;background-position: center;border-radius: 10px;border: 5px double  rgb(198, 132, 226);
+}
+.morebtn{
+    height: 40px;width: 100px;background-color: white;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145);  
+}
+.nextpage{
+    height: 100vh;width: 100%;background-color: rgb(198, 132, 226);display: flex;flex-direction: row;
+}
+.oneside{
+    height: 100%;width: 35%;background-color: rgb(198, 132, 226);position: relative;
+}
+.img1{
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg6.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;left: 50px;z-index: 3;top: 50px;
+}
+
+.img2{
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg7.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;top: 170px;right: 20px;z-index: 4;
+}
+
+.img3{
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg8.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;bottom: 100px;left: 70px;
+}
+.middel{
+    height: 100%;width: 35%;background-color: rgb(198, 132, 226);display: flex;align-items: center;justify-content: center;flex-direction: column;
+}
+.one{
+    height: 30%;width: 100%;background-color: rgb(198, 132, 226);color: white;display: flex;align-items: center;justify-content: center;
+    flex-direction: column;
+}
+.two{
+    height: 40%;width: 100%;background-color: rgb(198, 132, 226); display: flex;align-items: center;justify-content: center;
+
+}
+.two1{
+    height: 50%;width: 50%;background-color: antiquewhite;background-image: url("./eventimg12.jpg");background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+}
+.three{
+    height: 30%;width: 100%;background-color:rgb(198, 132, 226);display: flex;align-items: center;
+    justify-content: center;flex-direction: column;color: white;
+}
+.otherside{
+    height: 100%;width: 35%;background-color: rgb(198, 132, 226);position: relative;
+}
+.img4{
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg9.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;right: 50px;z-index: 3;top: 50px; 
+}
+.img5{
+    
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg10.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;top: 170px;left: 20px;z-index: 4;
+}
+.img6{
+    height: 250px;width: 250px;background-color:rgb(198, 132, 226) ;background-image: url("./eventimg11.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;position: absolute;bottom: 100px;right: 70px;
+}
+.lastpage{
+    height: 100vh;width: 100%;background-color: rgb(198, 132, 226);display: flex;align-items: center;justify-content: center;flex-direction: column;
+}
+.events{
+    height: 50px;width: 100%;color:  rgb(106, 16, 145) ;font-size: 30px;padding-left: 20px;background-color: lavender;
+}
+.alltype{
+    height: 40%;width: 100%;background-color: rgb(198, 132, 226);flex-direction: row;display: flex;
+     gap: 10%;align-items: center;justify-content: center;
+}
+.eventimg1{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg13.jpeg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+}
+.eventimg2{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg14.jpg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+}
+.eventimg3{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg15.jpg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+}
+
+.alltypes{
+    height:45%;width: 100%;background-color: rgb(198, 132, 226);flex-direction: row;
+    display: flex; gap: 10%;justify-content: center;align-items: center;
+}
+.eventimg4{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg16.jpg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+}
+.eventimg5{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg17.jpg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+
+}
+.eventimg6{
+    height: 250px;width: 250px;background-color: antiquewhite;background-image: url("./eventimg32.jpg");
+    background-size: 100% 100%;border-radius: 20px;border: 3px solid lavender;
+}
+.moreinfo{
+    height: 50px;width: 120px;background-color: white;
+    border: 10px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145); 
+}
+.firstpage{
+    height: 100vh;width: 100%;
+    background: linear-gradient(lavender,rgb(198, 132, 226));background-color: antiquewhite;
+}
+.marriagedata{
+    height: 70px;width: 100%;
+    background-color: white;
+    display: flex;align-items: center;justify-content: center;
+    font-size: 30px;color: rgb(91, 11, 126) ;font-style: italic;
+}
+.narriageimg{
+    height: 90%;width: 100%;
+    /* background-color: black; */
+    display: flex;align-items: center;justify-content: center;gap: 5%;
+}
+.mimg1{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg19.webp");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.mimg2{
+    height: 400px;width: 300px;background-color: aliceblue;background-image: url("./eventimg20.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.mimg3{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg21.webp");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.middlepage{
+    height: 100vh;width: 100%; background: linear-gradient(rgb(198, 132, 226),lavender);
+}
+.birthdayimg{
+    height: 90%;width: 100%;
+    /* background-color: black; */
+    display: flex;align-items: center;justify-content: center;gap: 5%;
+}
+.bimg1{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg22.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.bimg2{
+    height: 400px;width: 300px;background-color: aliceblue;background-image: url("./eventimg23.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.bimg3{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg25.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.middlepage1{
+    height: 100vh;width: 100%; background: linear-gradient(lavender,rgb(198, 132, 226));
+}
+.houseimg{
+    height: 90%;width: 100%;
+    /* background-color: black; */
+    display: flex;align-items: center;justify-content: center;gap: 5%;
+}
+
+.himg1{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg26.jpeg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.himg2{
+    height: 400px;width: 300px;background-color: aliceblue;background-image: url("./eventimg28.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.himg3{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg27.webp");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.middlepage2{
+    height: 100vh;width: 100%; background: linear-gradient(rgb(198, 132, 226),lavender);
+}
+.sareeimg{
+    height: 90%;width: 100%;
+    /* background-color: black; */
+    display: flex;align-items: center;justify-content: center;gap: 5%;
+}
+.simg1{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg29.webp");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.simg2{
+    height: 400px;width: 300px;background-color: aliceblue;background-image: url("./eventimg30.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.simg3{
+    height: 400px;width: 350px;background-color: aliceblue;background-image: url("./eventimg31.jpg");background-size: 100% 100%;
+    background-repeat: no-repeat;border-radius: 20px;
+}
+.tarditionalm{
+    height: 100vh;width: 100%;background-color:lavender;display: flex;align-items: center;justify-content: center;flex-direction: column;gap: 3%;
+}
+.tarditionalmdt{
+    height: 70px;width: 100%;
+    background-color: white;
+    display: flex;align-items: center;justify-content: center;
+    font-size: 30px;color: rgb(91, 11, 126) ;font-style: italic;
+}
+.slidert{
+    height: 40vh;
+    width: 80%;
+    background-color: lavender;
+    margin: 0px 60px;
+    position: relative;
+}
+.slidert1{
+    height: 40vh;width: 100%;
+}
+
+
+.dimg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.dimg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg40.jpeg");background-size: 100% 100%;
+}
+.dimg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg41.jpg");background-size: 100% 100%;
+}
+.dimg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg42.jpg");background-size: 100% 100%;
+}
+.timg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.timg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg43.jpg");background-size: 100% 100%;
+}
+.timg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg48.jpg");background-size: 100% 100%;
+}
+.timg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg49.jpg");background-size: 100% 100%;
+}
+.cimg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.cimg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg54.jpg");background-size: 100% 100%;
+}
+.cimg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg55.jpg");background-size: 100% 100%;
+}
+.cimg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg56.jpg");background-size: 100% 100%;
+}
+.brimg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.brimg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg61.jpg");background-size: 100% 100%;
+}
+.brimg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg62.jpg");background-size: 100% 100%;
+}
+.brimg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg63.jpeg");background-size: 100% 100%;
+}
+.hoimg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.hoimg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg69.jpg");background-size: 100% 100%;
+}
+.hoimg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg70.jpg");background-size: 100% 100%;
+}
+.hoimg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg71.jpg");background-size: 100% 100%;
+}
+.haimg{
+    height: 400px;width: 100%;display: flex;align-items: center;justify-content: center;gap: 10%;
+}
+.haimg1{
+height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg72.jpg");background-size: 100% 100%;
+}
+.haimg2{
+    height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg75.jpg");background-size: 100% 100%;
+}
+.haimg3{
+        height: 300px;width: 300px;background-color: aliceblue;border-radius: 20px;background-image: url("./eventimg73.jpg");background-size: 100% 100%;
+}
+.nextbtn{
+    height: 50px;width: 100%;background-color: lavender;
+}
+.get{
+    height: 40px;width: 100px;background-color: white;position: absolute;right: 335px;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145); 
+}
+.view1{
+    height: 100vh;width: 100%;background-color:lavender;
+}
+.infotrad{
+    height: 70px;width: 100%;
+    background-color: white;
+    display: flex;align-items: center;justify-content: center;
+    font-size: 30px;color: rgb(91, 11, 126) ;font-style: italic;
+}
+.info1{
+height: 93%;width: 100%;
+color: rgb(91, 11, 126)  ;font-size: 20px;display: flex;align-items: center;justify-content: center;flex-direction: row;
+}
+.info2{
+  height: 80%;width: 30%;background-color: lavender;align-content: center;text-align: justify;
+}
+.oimg{
+    height: 80%;width: 40%;background-color: lavender; display: flex;align-items: center;justify-content: center;gap: 5%;flex-direction: column;
+}
+.oimg11{
+    height: 50%;width: 100%;flex-direction: row;display: flex;align-items: center;justify-content: center;gap: 2%;
+}
+.oimg1{
+ height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg39.jpg");background-size: 100% 100%;
+}
+.oimg2{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg40.jpeg");background-size: 100% 100%;
+   }
+   .oimg22{
+    height: 50%;width: 100%;flex-direction: row;display: flex;align-items: center;justify-content: center;gap: 2%;
+   }
+   .oimg3{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg41.jpg");background-size: 100% 100%;
+   }
+   .oimg4{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg42.jpg");background-size: 100% 100%;
+   }
+   .trimg1{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg43.jpg");background-size: 100% 100%;
+   }
+   .trimg2{
+       height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg76.webp");background-size: 100% 100%;
+      }
+      .trimg3{
+        height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg46.png");background-size: 100% 100%;
+       }
+       .trimg4{
+           height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg77.webp");background-size: 100% 100%;
+          }
+          .chriimg1{
+            height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg78.jpg");background-size: 100% 100%;
+           }
+           .chriimg2{
+               height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg79.jpg");background-size: 100% 100%;
+              }
+              .chriimg3{
+                height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg54.jpg");background-size: 100% 100%;
+               }
+.chriimg4{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg55.jpg");background-size: 100% 100%;
+}
+.brriimg1{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg80.jpg");background-size: 100% 100%;
+   }
+   .brriimg2{
+       height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg62.jpg");background-size: 100% 100%;
+      }
+      .brriimg3{
+        height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg63.jpeg");background-size: 100% 100%;
+       }
+.brriimg4{
+height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg61.jpg");background-size: 100% 100%;
+}
+.horiimg1{
+    height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg69.jpg");background-size: 100% 100%;
+   }
+   .horiimg2{
+       height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg70.jpg");background-size: 100% 100%;
+      }
+      .horiimg3{
+        height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg68.jpg");background-size: 100% 100%;
+       }
+.horiimg4{
+height: 200px;width: 200px;background-color: antiquewhite;background-image: url("./eventimg65.jpg");background-size: 100% 100%;
+}
+.aboutus{
+    height: 500px;width: 100%;background-color:lavender ;display: flex;align-items: center;justify-content: center;
+}
+.aboutdatas{
+    font-size: 20px;color: rgb(91, 11, 126) ;
+}
+.contactbtn{
+    height: 40px;width: 100px;background-color: white;
+    border: 5px double rgb(198, 132, 226) ;border-radius: 10px;font-size: 15px;color:  rgb(106, 16, 145);
+}
+.contact1{
+    height: 100vh;width: 100%;background-color: lavender;padding-left: 20px;
+}
+.contact2{
+    height: 100px;width: 100%;font-size: 30px;color:  rgb(91, 11, 126) ;align-items: center;justify-content: center;display: flex;padding-left: 20px;
+}
+.contact3{
+  height: 90%;width: 50%;font-size: 20px;color:  rgb(91, 11, 126) ;
+}
+.contact4{
+    height: 100%;width: 100%;background-color: aqua;
+}
+
+    
+.foot{
+    height: 100px;width: 100%;background-color: rgb(198, 132, 226);display: flex;
+    align-items: center;justify-content: center;
+    background: linear-gradient(rgb(198, 132, 226),rgb(151, 171, 171));color:  rgb(91, 11, 126) ;
+}
+.foot1{
+    width: 30%;height: 100px;display: flex;align-items: center;justify-content: center;flex-direction: column;
+}
+.foot2{
+    width: 30%;height: 100px;display: flex;align-items: center;justify-content: center;flex-direction: column;color: white;
+    font-size: 30px;
+}
+.foot3{
+    width: 30%;height: 100px;display: flex;align-items: center;justify-content: center;flex-direction: column;color: white;
+    font-size: 20px;
+}

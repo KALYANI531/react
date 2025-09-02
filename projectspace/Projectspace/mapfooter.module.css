@@ -1,0 +1,120 @@
+.footer {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #f1f1f1;
+  padding: 50px 20px 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.footerTop {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.footerTitle {
+  font-size: 2rem;
+  color: #facc15;
+  margin-bottom: 10px;
+}
+
+.footerTagline {
+  font-size: 1rem;
+  color: #d1d5db;
+  opacity: 0.85;
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  text-align: center;
+  gap: 20px;
+}
+
+.footerColumn {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footerColumn h4 {
+  margin-bottom: 12px;
+  color: #facc15;
+  font-size: 1.1rem;
+}
+
+.footerColumn ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footerColumn ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footerColumn ul li:hover {
+  color: #facc15;
+}
+
+.footerInput {
+  padding: 10px;
+  width: 100%;
+  max-width: 250px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  outline: none;
+  background-color: #1f2937;
+  color: white;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.3);
+}
+
+.footerInput::placeholder {
+  color: #9ca3af;
+}
+
+.footerButton {
+  padding: 10px 20px;
+  background-color: #facc15;
+  border: none;
+  border-radius: 6px;
+  color: #1f2937;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.footerButton:hover {
+  background-color: #eab308;
+  transform: translateY(-1px);
+}
+
+.footerIcons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+.footerIcons svg {
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footerIcons svg:hover {
+  color: #facc15;
+  transform: scale(1.2);
+}
+
+.footerBottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,52 @@
+.admin-form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #1a1f3c; /* deep blue background */
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.admin-form-container h2{
+    color: white;
+}
+.admin-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff; /* white text for contrast */
+}
+
+.admin-form label {
+  display: block;
+  margin-bottom: 15px;
+  color: #d1d9ff; /* light bluish-gray for labels */
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #4a5c82; /* subtle blue-gray border */
+  border-radius: 6px;
+  background-color: #2a3050; /* darker input background */
+  color: #ffffff;
+}
+
+.admin-form input::placeholder {
+  color: #a0a9c8; /* placeholder text color */
+}
+
+.admin-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #e9ebed; /* deep navy blue */
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.admin-form button:hover {
+  background-color: #1d78d3; /* darker hover shade */
+}

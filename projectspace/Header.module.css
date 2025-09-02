@@ -1,0 +1,160 @@
+.header {
+  background: linear-gradient(135deg, #004aad, #0077ff);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  flex: 1 0 100%;
+}
+
+.navLink {
+  margin-top: 0.5rem;
+  background: white;
+  color: #004aad;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.navLink:hover {
+  background-color: #e0e0e0;
+}
+
+@media (min-width: 600px) {
+  .title {
+    flex: initial;
+  }
+
+  .navLink {
+    margin-top: 0;
+  }
+} 
+
+
+
+.centerMessage {
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 600px; 
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #004aad;
+}
+
+.instructions {
+  background: #f9fbff;
+  padding: 2rem 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 119, 255, 0.15);
+  color: #222;
+  max-width: 900px;
+  margin: 3rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  position: relative;
+}
+
+.ins {
+  color: #004aad;
+  font-weight: 800;
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.instructionBlock {
+  margin-bottom: 2.5rem;
+  padding: 1.5rem 2rem;
+  border-left: 6px solid #0077ff;
+  background-color: #e8f0fe;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 119, 255, 0.1);
+  transition: box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.instructionBlock:hover {
+  box-shadow: 0 8px 24px rgba(0, 119, 255, 0.3);
+}
+
+.instructionBlock h2 {
+  margin-bottom: 1rem;
+  color: #003d99;
+  font-weight: 700;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.instructionBlock h3 {
+  color: #0055cc;
+  margin-top: 1.2rem;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+ul {
+  margin-left: 1.8rem;
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li::before {
+  content: "✓";
+  color: #0077ff;
+  font-weight: bold;
+  margin-right: 0.6rem;
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  transition: color 0.2s ease;
+}
+
+ul li:hover {
+  color: #004aad;
+  cursor: default;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .instructions {
+    padding: 1.5rem 1.2rem;
+    max-width: 100%;
+  }
+
+  .instructionBlock {
+    padding: 1rem 1.2rem;
+  }
+
+  .ins {
+    font-size: 1.8rem;
+  }
+
+  .instructionBlock h2 {
+    font-size: 1.3rem;
+  }
+}

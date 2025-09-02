@@ -1,0 +1,31 @@
+.detailsContainer {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fb;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+h3 {
+  color: #004aad;
+  margin-bottom: 1rem;
+}
+
+/* New div wrapper for image */
+.imageWrapper {
+  margin-top: 1rem;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  display: inline-block; /* shrink to fit image size */
+}
+
+/* Style the image inside the wrapper */
+.referenceImage {
+  width: 100%;
+  max-width: 350px; /* optional max size */
+  border-radius: 10px;
+  display: block;
+}

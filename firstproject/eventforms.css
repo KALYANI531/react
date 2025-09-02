@@ -1,0 +1,77 @@
+*{
+    margin: 0;padding: 0;
+}
+.conatiner{
+    height: 750px;width: 100%;background-color: rgb(179, 103, 230);
+     display: flex;align-items: center;justify-content: center;
+   background-image: url("./image21.avif");background-size: cover;
+    
+}
+.max{
+    height:70% ;width: 30%;background-color:  white;z-index: 3;border-radius: 20px 0px 0px 20px ;display: flex;align-items: center;
+    justify-content: center;flex-direction: column;background-image: url("./image10.avif");background-size: cover;
+}
+h1{
+    color:  rgb(128, 18, 201);
+}
+h3{
+    color: rgb(160, 22, 206);
+}
+.mini{
+    height: 70%;width: 30%;background-color:    rgb(179, 103, 230);
+    /* display: flex;align-items: center;justify-content: center;
+    flex-direction: column; */
+    border-radius: 0px 20px 20px 0px ;gap: 1%;
+}
+.logo1{
+    height: 70px;width: 80px;border-radius: 50%;
+    background: url("./image20.png");background-size: 100% 100%;
+}
+.logo{
+    height: 20%;width: 100%;display: flex;align-items: center;justify-content: center
+}
+.matter{
+    height:10%;width: 100%;color: white;font-size: 30px;display: flex;
+    align-items: center;justify-content: center;
+}
+.user{
+    position: absolute;left: 63px;top: 0px;
+}
+.pass{
+    position: absolute;left: 63px;top: 65px;  
+}
+.login
+{
+    height: 40%;width: 100%;display: flex;align-items: center;justify-content: center;flex-direction: column;
+    position: relative;
+}
+input{
+    height: 30px;width: 70%;border: 2px double black;border-radius: 8px;
+}
+button{
+    height: 30px;width: 70%;border: 2px double black;background-color: rgb(219, 219, 231);
+    border-radius: 5px;font-size: 20px;color: white;background-color: rgb(102, 16, 183);
+
+}
+.media{
+    height: 25%;width: 100%;display: flex;align-items: center;justify-content: center;flex-direction: column;gap: 7%;
+}
+.or{
+    height: 1px;width: 70%;background-color: aliceblue;display: flex;align-items: center;justify-content: center;
+}
+.icon{
+    height: 40px;width: 70%;display: flex;align-items: center;justify-content: center;flex-direction: row;gap: 4%;
+}
+.icon1{
+    height: 40px;width: 25%;background-color: aliceblue;display: flex;align-items: center;justify-content: center;
+}
+.icon2{
+    height: 40px;width: 25%;background-color: aliceblue;display: flex;align-items: center;justify-content: center;
+}
+.icon3{
+    height: 40px;width: 25%;background-color: aliceblue;display: flex;align-items: center;justify-content: center;
+}
+.create{
+    height: 5%;width: 70%;display: flex;align-items: center;justify-content: center;color: white;
+}
+
